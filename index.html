@@ -1,14 +1,38 @@
 
 <!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="utf-8">
-    <title>Change Calculator</title>
-  </head>
-  <body>
-    <!-- Write your markup here -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Change Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-    <!-- Don't forget to add your <script> tag here -->
+  <div class="calculator">
+    <h1>Change Calculator</h1>
 
-  </body>
+    <label for="amount-due">Amount Due: $</label>
+    <input id="amount-due" type="number" step="0.01">
+
+    <label for="amount-received">Amount Received: $</label>
+    <input id="amount-received" type="number" step="0.01">
+
+    <button id="calculate-change" type="button">Calculate</button>
+
+    <!-- Animated total -->
+    <h3 id="result"></h3>
+
+    <!-- Test-required <p> outputs -->
+    <p id="dollars-output"></p>
+    <p id="quarters-output"></p>
+    <p id="dimes-output"></p>
+    <p id="nickels-output"></p>
+    <p id="pennies-output"></p>
+
+    <!-- Animated breakdown list -->
+    <ul id="breakdown-list"></ul>
+  </div>
+
+  <script src="main.js"></script>
+</body>
 </html>

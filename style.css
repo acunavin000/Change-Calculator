@@ -1,0 +1,131 @@
+body {
+  font-family: "Roboto", sans-serif;
+  background: linear-gradient(135deg, #d4fc79, #96e6a1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.calculator {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  width: 340px;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+h2 {
+  color: #1b5e20;
+  margin-bottom: 25px;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  color: #2e7d32;
+  margin-top: 10px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  font-size: 18px;
+  border: 2px solid #81c784;
+  border-radius: 10px;
+  margin-top: 5px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+input:focus {
+  border-color: #388e3c;
+}
+
+button {
+  margin-top: 20px;
+  background: #43a047;
+  color: white;
+  font-size: 18px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #2e7d32;
+}
+
+#result {
+  margin-top: 25px;
+  font-weight: bold;
+  color: #1b5e20;
+  font-size: 24px;
+}
+
+.breakdown {
+  margin-top: 20px;
+  text-align: left;
+  font-size: 16px;
+  color: #2e7d32;
+}
+
+.breakdown ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.breakdown li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: slideIn 0.5s ease forwards;
+}
+
+.breakdown img {
+  width: 30px;
+  height: auto;
+  margin-right: 10px;
+}
+
+/* ensure we can re-trigger animations by resetting inline styles */
+.breakdown li.reset {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+#breakdown-list img {
+  width: 40px;       /* Set the width to whatever looks good */
+  height: auto;       /* Keep aspect ratio */
+  vertical-align: middle;
+  margin-right: 8px;  /* Space between image and text */
+  border-radius: 5px; /* optional: round corners for bills/coins */
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
